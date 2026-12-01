@@ -81,6 +81,70 @@
     {
       "route_short_name": "NCDV",
       "route_id": 9015
+    },
+    {
+      "route_short_name": "2P1",
+      "route_id": 20016001
+    },
+    {
+      "route_short_name": "3P11",
+      "route_id": 30016011
+    },
+    {
+      "route_short_name": "3P22",
+      "route_id": 30016022
+    },
+    {
+      "route_short_name": "3P33",
+      "route_id": 30016033
+    },
+    {
+      "route_short_name": "5P11",
+      "route_id": 50016011
+    },
+    {
+      "route_short_name": "5P22",
+      "route_id": 50016022
+    },
+    {
+      "route_short_name": "8P1",
+      "route_id": 80016001
+    },
+    {
+      "route_short_name": "9P1",
+      "route_id": 90016001
+    },
+    {
+      "route_short_name": "10P2",
+      "route_id": 100016002
+    },
+    {
+      "route_short_name": "10P4",
+      "route_id": 100016004
+    },
+    {
+      "route_short_name": "12P1",
+      "route_id": 120016001
+    },
+    {
+      "route_short_name": "17P1",
+      "route_id": 170016001
+    },
+    {
+      "route_short_name": "17P2",
+      "route_id": 170016002
+    },
+    {
+      "route_short_name": "20P1",
+      "route_id": 200016001
+    },
+    {
+      "route_short_name": "20P2",
+      "route_id": 200016002
+    },
+    {
+      "route_short_name": "23P1",
+      "route_id": 230016001
     }
   ],
   "route_id_next_char_configs": [
@@ -93,15 +157,36 @@
       "id_part": 29000
     }
   ],
-  "use_route_long_name_for_route_short_name": true,
-  "route_long_name_remove_route_id": true,
+  "use_route_long_name_for_route_short_name": false,
+  "route_long_name_remove_route_id": false,
   "default_route_long_name_enabled": true,
   "direction_finder_enabled": true,
+  "direction_headsign_cleaners": [
+    {
+      "regex": "^[l]\\w+ - ",
+      "ignore_case": true,
+      "regex_comment": "Start with L RSN"
+    },
+    {
+      "comment": "Remove after ' - '",
+      "regex": " - .*"
+    },
+    {
+      "comment": "remove parentheses at the end",
+      "regex": "\\s*\\([^)]*\\)$"
+    }
+  ],
+  "allow_non_descriptive_head_signs_until": {
+    "20016001": "20271201",
+    "100016002": "20271201",
+    "100016004": "20271201"
+  },
   "trip_id_cleanup_regex": "\\d{4}-\\w{3}-|(lv|-d|-s|-w)|-\\d{2}(-|$)",
   "trip_headsign_cleaners": [
     {
       "regex": "^(aller|retour)$",
-      "ignore_case": true
+      "ignore_case": true,
+      "comment": "Remove aller/retour"
     },
     {
       "regex": "^[l]\\w+ - ",
@@ -121,21 +206,46 @@
       "replacement": "Après-Midi"
     },
     {
-      "regex": "corneilla\\s*-\\s*la\\s*-\\s*rivière",
+      "regex": "\\s*-\\s*la\\s*-\\s*rivière",
       "ignore_case": true,
-      "replacement": "Corneilla-la-Rivière"
+      "replacement": "-la-Rivière"
     },
     {
-      "regex": "pézilla\\s*-\\s*la\\s*-\\s*rivière",
+      "regex": "(Espir[ae][- ](De[- ])?L'Agly)",
       "ignore_case": true,
-      "replacement": "Pézilla-la-Rivière"
+      "replacement": "Espira-de-l'Agly"
     },
     {
       "regex": "Assiscl",
       "ignore_case": true,
       "is_word": true,
       "replacement": "Assiscle"
+    },
+    {
+      "regex": "(([.]+Gare Routière)|(Gare Routière[.]+))",
+      "ignore_case": true,
+      "replacement": "GR"
+    },
+    {
+      "regex": "(Universitaire)",
+      "ignore_case": true,
+      "replacement": "U"
+    },
+    {
+      "regex": "(\\(?Jeantet Violet\\)?)",
+      "ignore_case": true,
+      "replacement": "J Violet"
+    },
+    {
+      "comment": "Remove before ' - '",
+      "regex": ".* - "
+    },
+    {
+      "comment": "Keep only parentheses content",
+      "regex": "\\(([^)]*)\\)",
+      "replacement": "$1"
     }
   ],
+  "disabled": [],
   "use_stop_id_hash_code": true
 }

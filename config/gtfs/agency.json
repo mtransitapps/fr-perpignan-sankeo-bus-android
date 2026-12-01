@@ -4,6 +4,8 @@
   "default_color_comment": "BLUE from website CSS",
   "service_id_cleanup_regex": "^\\d{4}-\\w{3}-|(lv|-d|-s|-w)|-\\d{2}(-|$)",
   "default_strings_cleaner_enabled": true,
+  "to_lower_upper_case_words": true,
+  "to_lower_upper_case_words_min_pct": 0.01,
   "ignore_upper_case_words": [
     "TGV",
     "SNCF",
@@ -13,6 +15,7 @@
     "BFM",
     "LEPA",
     "CFA",
-    "liO"
+    "liO",
+    "GR"
   ]
 }
