@@ -1,29 +1,29 @@
-101,0,'Orfila/Roseraie',1
-100,0,'St-Féliu Avall',1
-201,0,'Cliniques/Corneilla-La-Rivière',2
+101,0,'Cabestany Orfila/Roseraie',1
+100,0,'St Feliu Avall',1
+201,0,'Corneilla Riv/St Esteve Cliniques',2
 200,0,'Saleilles/Villeneuve Raho',2
 301,0,'Canet Sud',3
 300,0,'Gare TGV',3
-400,0,'Caratg',4
+400,0,'Canohes Caratg',4
 401,0,'Torreilles Plage',4
 500,0,'Gare TGV',5
 501,0,'Ste-Marie Plage',5
+601,0,'Baixas Templiers',6
 600,0,'Bon Secours',6
-601,0,'Templiers',6
 701,0,'Diderot',7
 700,0,'Parc Sports',7
 801,0,'Cabestany',8
-800,0,'Catalogne Brasserie',8
+800,0,'Catalogne',8
 900,0,'Gare Routière Méditerranée',9
-901,0,'Pas Échelle',9
+901,0,'Vingrau Pas Échelle',9
 1000,0,'Gare TGV',10
-1001,0,'Le Barcarès',10
+1001,0,'Le Barcar',10
 1100,0,'Gare TGV',11
-1101,0,'St-Laurent Salanque',11
+1101,0,'St Laurent Slque',11
 1501,0,'Castillet',15
 1500,0,'Pollestres',15
-1601,0,'Cap Roussillon',16
 1600,0,'Languedoc',16
+1601,0,'Rivesaltes Cap Roussillon',16
 1701,0,'Cassagnes',17
 1700,0,'Estagel',17
 1800,0,'Calce Village',18
@@ -32,25 +32,230 @@
 1901,0,'Opoul',19
 2001,0,'Gare Routière Méditerranée',20
 2000,0,'Llupia Mimosas',20
-2101,0,'Espace Entreprises',21
+2101,0,'Espace Entreprises/Rivesaltes Espace Méditerranée',21
 2100,0,'Gare Routière Méditerranée',21
 2200,0,'Gare Routière Méditerranée/Lurçat',22
 2201,0,'St-Nazaire Era',22
-2300,0,'Caratg',23
+2300,0,'Canohes Caratg',23
 2301,0,'Gare Routière Méditerranée',23
 2401,0,'Massilia',24
 2400,0,'Parc Sports',24
 2500,0,'Bois Des Pins',25
-2501,0,'Catalogne J Violet',25
+2501,0,'Catalogne',25
 2600,0,'Chefdebien',26
 2601,0,'Lycée Maillol',26
+10000,0,'Baho',100
+10101,0,'Après-Midi',101
+10100,0,'Matin',101
+10301,0,'Après-Midi',103
+10300,0,'Matin',103
+10401,0,'Après-Midi',104
+10400,0,'Matin',104
+10501,0,'Après-Midi',105
+10500,0,'Matin',105
+10701,0,'Après-Midi',107
+10700,0,'Matin',107
+10801,0,'Après-Midi',108
+10800,0,'Matin',108
+10901,0,'Après-Midi',109
+10900,0,'Matin',109
+11001,0,'Bompas',110
+11000,0,'Collège Jean Mermoz',110
+11200,0,'Saleilles',112
+11401,0,'Après-Midi',114
+11400,0,'Matin',114
+11501,0,'Après-Midi',115
+11500,0,'Matin',115
+11601,0,'Après-Midi',116
+11600,0,'Matin',116
+11700,0,'Canohès',117
+11801,0,'Après-Midi',118
+11800,0,'Matin',118
+12000,0,'Collège Irene Joliot-Curie',120
+12001,0,'Espira-De-L''Agly',120
+12201,0,'Après-Midi',122
+12200,0,'Matin',122
+12301,0,'Après-Midi',123
+12300,0,'Matin',123
+12501,0,'Après-Midi',125
+12500,0,'Matin',125
+12601,0,'Après-Midi',126
+12600,0,'Matin',126
+12701,0,'Après-Midi',127
+12700,0,'Matin',127
+12801,0,'Après-Midi',128
+12800,0,'Matin',128
+12901,0,'Après-Midi',129
+12900,0,'Matin',129
+13001,0,'Après-Midi',130
+13000,0,'Matin',130
+13100,0,'Collège Jean Mermoz',131
+13101,0,'Le Barcarès',131
+13201,0,'Toulouges',132
+13300,0,'Le Soler',133
+13401,0,'Après-Midi',134
+13400,0,'Matin',134
+13500,0,'Bon Secours',135
+13501,0,'Castelnou',135
+13601,0,'Après-Midi',136
+13600,0,'Matin',136
+13701,0,'Après-Midi',137
+13700,0,'Matin',137
+13801,0,'Après-Midi',138
+13800,0,'Matin',138
+13901,0,'Après-Midi',139
+13900,0,'Matin',139
+14101,0,'Après-Midi',141
+14100,0,'Matin',141
+14201,0,'Après-Midi',142
+14200,0,'Matin',142
+14301,0,'Après-Midi',143
+14300,0,'Matin',143
+14401,0,'Après-Midi',144
+14400,0,'Matin',144
+14501,0,'Après-Midi',145
+14500,0,'Matin',145
+14600,0,'Pézilla-La-Riv',146
+14801,0,'Après-Midi',148
+14800,0,'Matin',148
+14901,0,'Après-Midi',149
+14900,0,'Matin',149
+15001,0,'Après-Midi',150
+15000,0,'Matin',150
+15201,0,'Après-Midi',152
+15200,0,'Matin',152
+15400,0,'Le Soler',154
+15501,0,'Après-Midi',155
+15500,0,'Matin',155
+15601,0,'Après-Midi',156
+15600,0,'Matin',156
+15700,0,'Ponteilla',157
+15800,0,'Collège Pompeu Fabra',158
+15801,0,'Nyls',158
+15901,0,'Loge Mer',159
+16101,0,'Après-Midi',161
+16100,0,'Matin',161
+16200,0,'Rivesaltes',162
+16301,0,'Rivesaltes',163
+16300,0,'Sacré Coeur',163
+16501,0,'Après-Midi',165
+16500,0,'Matin',165
+16701,0,'Après-Midi',167
+16700,0,'Matin',167
+16800,0,'Collège Pablo Casals',168
+16801,0,'Réart',168
+16901,0,'Après-Midi',169
+16900,0,'Matin',169
+17001,0,'Loge Mer',170
+17101,0,'Après-Midi',171
+17100,0,'Matin',171
+17201,0,'Après-Midi',172
+17200,0,'Matin',172
+17301,0,'Après-Midi',173
+17300,0,'Matin',173
+17401,0,'Aloès',174
+17400,0,'Lycée Maillol',174
+17501,0,'Après-Midi',175
+17500,0,'Matin',175
+17600,0,'St-Estève',176
+17701,0,'Après-Midi',177
+17700,0,'Matin',177
+17801,0,'Aloès',178
+17800,0,'Lycée Maillol',178
+17900,0,'Collège Pompeu Fabra',179
+17901,0,'La Bressola',179
+18000,0,'St-Féliu-D''Avall',180
+18101,0,'Après-Midi',181
+18100,0,'Matin',181
+18201,0,'Après-Midi',182
+18200,0,'Matin',182
+18300,0,'Collège Jean Mermoz',183
+18301,0,'Zone Artisanale',183
+18400,0,'Collège Jean Mermoz',184
+18401,0,'Zone Artisanale',184
+18500,0,'St-Laurent-De-La-Salanque',185
+18601,0,'La Tourre',186
+18600,0,'Lycée St-Louis Gonzague',186
+18700,0,'St-Laurent-De-La-Salanque',187
+18801,0,'Après-Midi',188
+18800,0,'Matin',188
+18900,0,'St-Laurent-De-La-Salanque',189
+19001,0,'Après-Midi',190
+19000,0,'Matin',190
+19101,0,'Après-Midi',191
+19100,0,'Matin',191
+19201,0,'Après-Midi',192
+19200,0,'Matin',192
+19301,0,'Après-Midi',193
+19300,0,'Matin',193
+19401,0,'Après-Midi',194
+19400,0,'Matin',194
+19500,0,'St-Laurent-De-La-Salanque',195
+19600,0,'Villelongue-De-La-Salanque',196
+19701,0,'Après-Midi',197
+19700,0,'Matin',197
+19801,0,'Après-Midi',198
+19800,0,'Matin',198
+20000,0,'Torreilles',200
+20100,0,'Collège Jean Mermoz',201
+20101,0,'Torreilles Plage',201
+20200,0,'Torreilles',202
+20301,0,'Après-Midi',203
+20300,0,'Matin',203
+20401,0,'Après-Midi',204
+20400,0,'Matin',204
+20601,0,'Après-Midi',206
+20600,0,'Matin',206
+20701,0,'Après-Midi',207
+20700,0,'Matin',207
+20801,0,'Loge De Mer',208
+20900,0,'Collège Jean Moulin',209
+20901,0,'Gaulle',209
+21001,0,'Après-Midi',210
+21000,0,'Matin',210
+21100,0,'Le Soler',211
+21301,0,'Après-Midi',213
+21300,0,'Matin',213
+21401,0,'Collège N-D Anges',214
+21500,0,'Collège Irene Joliot-Curie',215
+21501,0,'Pas Échelle',215
+21601,0,'Après-Midi',216
+21600,0,'Matin',216
+21701,0,'Après-Midi',217
+21700,0,'Matin',217
+21800,0,'Bressola Haut Vernet',218
+21900,0,'Bois Des Pins',219
+22001,0,'Après-Midi',220
+22000,0,'Matin',220
+30101,0,'Après-Midi',301
+30100,0,'Matin',301
+30901,0,'Après-Midi',309
+30900,0,'Matin',309
+50500,0,'Gare Routière',505
+50600,0,'Gare Routière',506
+50700,0,'Gare Routière',507
+50901,0,'Après-Midi',509
+50900,0,'Matin',509
+51001,0,'Après-Midi',510
+51000,0,'Matin',510
+51401,0,'Gare Routière',514
+51500,0,'Gare Routière',515
+51701,0,'Gare Routière',517
+51801,0,'Gare Routière',518
+51900,0,'Gare Routière',519
+52001,0,'Après-Midi',520
+52000,0,'Matin',520
+52101,0,'Gare Routière',521
+52201,0,'Gare Routière',522
 900300,0,'Jean Moulin',9003
-900301,0,'Parking Universitaire',9003
-900501,0,'Castillet',9005
-900500,0,'Cité Universitaire',9005
-900601,0,'Canet Sud',9006
-900600,0,'Vert Vallon',9006
-901500,0,'Quai Nobel',9015
+900301,0,'Parking U',9003
+900501,0,'Castillet 1',9005
+900500,0,'Cité U',9005
+900601,0,'Canet''On Canet S',9006
+900600,0,'Canet''On Vert Vallon',9006
+901301,0,'Castillet 1',9013
+901300,0,'Cimetière Sud',9013
+901500,0,'Navette Coeur Ville',9015
 1000001,0,'Languedoc',10000
 1000000,0,'Tecnosud 2',10000
 2000000,0,'Cité St-Assiscle',20000
@@ -59,17 +264,48 @@
 2900200,0,'Gare Routière Méditerranée',29002
 2900301,0,'Canet Plage',29003
 2900300,0,'Catalogne J Violet',29003
-2900400,0,'Caratg',29004
+2900400,0,'Canohes Caratg',29004
 2900401,0,'Catalogne J Violet',29004
 2900500,0,'Gare TGV',29005
 2900501,0,'Ste-Marie Plage',29005
+2900601,0,'Baixas Templiers',29006
 2900600,0,'Catalogne J Violet',29006
-2900601,0,'Templiers',29006
 2900900,0,'Catalogne J Violet',29009
-2900901,0,'Espira Agly',29009
-2901200,0,'Catalogne J Violet',29012
+2900901,0,'Espira-De-L''Agly',29009
+2901200,0,'Catalogne',29012
 2901201,0,'Torreilles Plage',29012
 3000000,0,'Flandres Dunkerque',30000
 3000001,0,'Sankéo',30000
 4000000,0,'Baillat/Tourné',40000
 4000001,0,'Bas Vernet 4',40000
+2001600100,0,'Nouveau Logis',20016001
+2001600101,0,'Nouveau Logis',20016001
+3001601101,0,'Après-Midi',30016011
+3001601100,0,'Matin',30016011
+3001602201,0,'Après-Midi',30016022
+3001602200,0,'Matin',30016022
+3001603301,0,'Après-Midi',30016033
+3001603300,0,'Matin',30016033
+5001601101,0,'Après-Midi',50016011
+5001601100,0,'Matin',50016011
+5001602201,0,'Après-Midi',50016022
+5001602200,0,'Matin',50016022
+8001600101,0,'Après-Midi',80016001
+8001600100,0,'Matin',80016001
+9001600101,0,'Ecole Vingrau',90016001
+9001600100,0,'Palais Congrès',90016001
+10001600201,0,'Ecole Jean Moulin',100016002
+10001600200,0,'Ecole Jean Moulin',100016002
+10001600400,0,'Ecole Jean Moulin',100016004
+10001600401,0,'Ecole Jean Moulin',100016004
+12001600101,0,'Après-Midi',120016001
+12001600100,0,'Matin',120016001
+17001600101,0,'Ecole Latour France',170016001
+17001600201,0,'Après-Midi',170016002
+17001600200,0,'Matin',170016002
+20001600101,0,'Après-Midi',200016001
+20001600100,0,'Matin',200016001
+20001600201,0,'Après-Midi',200016002
+20001600200,0,'Matin',200016002
+23001600101,0,'Après-Midi',230016001
+23001600100,0,'Matin',230016001
