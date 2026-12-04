@@ -1,10 +1,10 @@
 101,0,'Cabestany Orfila/Roseraie',1
-100,0,'St Feliu Avall',1
-201,0,'Corneilla Riv/St Esteve Cliniques',2
+100,0,'Saint-Féliu-D''Avall',1
+201,0,'Cliniques/Corneilla-La-Rivière',2
 200,0,'Saleilles/Villeneuve Raho',2
 301,0,'Canet Sud',3
 300,0,'Gare TGV',3
-400,0,'Canohes Caratg',4
+400,0,'Caratg',4
 401,0,'Torreilles Plage',4
 500,0,'Gare TGV',5
 501,0,'Ste-Marie Plage',5
@@ -13,13 +13,13 @@
 701,0,'Diderot',7
 700,0,'Parc Sports',7
 801,0,'Cabestany',8
-800,0,'Catalogne',8
+800,0,'Catalogne Brasserie',8
 900,0,'Gare Routière Méditerranée',9
 901,0,'Vingrau Pas Échelle',9
 1000,0,'Gare TGV',10
-1001,0,'Le Barcar',10
+1001,0,'Le Barcarès',10
 1100,0,'Gare TGV',11
-1101,0,'St Laurent Slque',11
+1101,0,'Saint-Laurent-De-La-Salanque',11
 1501,0,'Castillet',15
 1500,0,'Pollestres',15
 1600,0,'Languedoc',16
@@ -32,11 +32,11 @@
 1901,0,'Opoul',19
 2001,0,'Gare Routière Méditerranée',20
 2000,0,'Llupia Mimosas',20
-2101,0,'Espace Entreprises/Rivesaltes Espace Méditerranée',21
+2101,0,'Espace Entreprises',21
 2100,0,'Gare Routière Méditerranée',21
 2200,0,'Gare Routière Méditerranée/Lurçat',22
 2201,0,'St-Nazaire Era',22
-2300,0,'Canohes Caratg',23
+2300,0,'Caratg',23
 2301,0,'Gare Routière Méditerranée',23
 2401,0,'Massilia',24
 2400,0,'Parc Sports',24
@@ -249,13 +249,13 @@
 52201,0,'Gare Routière',522
 900300,0,'Jean Moulin',9003
 900301,0,'Parking U',9003
-900501,0,'Castillet 1',9005
+900501,0,'Castillet',9005
 900500,0,'Cité U',9005
-900601,0,'Canet''On Canet S',9006
-900600,0,'Canet''On Vert Vallon',9006
+900601,0,'Canet Sud',9006
+900600,0,'Vert Vallon',9006
 901301,0,'Castillet 1',9013
 901300,0,'Cimetière Sud',9013
-901500,0,'Navette Coeur Ville',9015
+901500,0,'Quai Nobel',9015
 1000001,0,'Languedoc',10000
 1000000,0,'Tecnosud 2',10000
 2000000,0,'Cité St-Assiscle',20000
@@ -264,15 +264,15 @@
 2900200,0,'Gare Routière Méditerranée',29002
 2900301,0,'Canet Plage',29003
 2900300,0,'Catalogne J Violet',29003
-2900400,0,'Canohes Caratg',29004
+2900400,0,'Caratg',29004
 2900401,0,'Catalogne J Violet',29004
 2900500,0,'Gare TGV',29005
 2900501,0,'Ste-Marie Plage',29005
-2900601,0,'Baixas Templiers',29006
 2900600,0,'Catalogne J Violet',29006
+2900601,0,'Templiers',29006
 2900900,0,'Catalogne J Violet',29009
 2900901,0,'Espira-De-L''Agly',29009
-2901200,0,'Catalogne',29012
+2901200,0,'Catalogne J Violet',29012
 2901201,0,'Torreilles Plage',29012
 3000000,0,'Flandres Dunkerque',30000
 3000001,0,'Sankéo',30000
