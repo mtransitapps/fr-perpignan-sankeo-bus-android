@@ -1,5 +1,5 @@
-101,0,'Cabestany Orfila/Roseraie',1
-100,0,'Saint-Féliu-D''Avall',1
+101,0,'Orfila/Roseraie',1
+100,0,'St-Féliu Avall',1
 201,0,'Cliniques/Corneilla-La-Rivière',2
 200,0,'Saleilles/Villeneuve Raho',2
 301,0,'Canet Sud',3
@@ -8,22 +8,22 @@
 401,0,'Torreilles Plage',4
 500,0,'Gare TGV',5
 501,0,'Ste-Marie Plage',5
-601,0,'Baixas Templiers',6
 600,0,'Bon Secours',6
+601,0,'Templiers',6
 701,0,'Diderot',7
 700,0,'Parc Sports',7
 801,0,'Cabestany',8
 800,0,'Catalogne Brasserie',8
 900,0,'Gare Routière Méditerranée',9
-901,0,'Vingrau Pas Échelle',9
+901,0,'Pas Échelle',9
 1000,0,'Gare TGV',10
 1001,0,'Le Barcarès',10
 1100,0,'Gare TGV',11
-1101,0,'Saint-Laurent-De-La-Salanque',11
+1101,0,'St-Laurent Salanque',11
 1501,0,'Castillet',15
 1500,0,'Pollestres',15
+1601,0,'Cap Roussillon',16
 1600,0,'Languedoc',16
-1601,0,'Rivesaltes Cap Roussillon',16
 1701,0,'Cassagnes',17
 1700,0,'Estagel',17
 1800,0,'Calce Village',18
@@ -41,7 +41,7 @@
 2401,0,'Massilia',24
 2400,0,'Parc Sports',24
 2500,0,'Bois Des Pins',25
-2501,0,'Catalogne',25
+2501,0,'Catalogne J Violet',25
 2600,0,'Chefdebien',26
 2601,0,'Lycée Maillol',26
 10000,0,'Baho',100
