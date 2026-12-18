@@ -1,10 +1,10 @@
 101,0,'Orfila/Roseraie',1
 100,0,'St-Féliu Avall',1
 201,0,'Corneilla-La-Riv/St-Estève Cliniques',2
-200,0,'Saleilles/Villeneuve Raho',2
+200,0,'Villeneuve Raho',2
 301,0,'Canet Sud',3
 300,0,'Gare TGV',3
-400,0,'Caratg',4
+400,0,'Canohès Caratg',4
 401,0,'Torreilles Plage',4
 500,0,'Gare TGV',5
 501,0,'Ste-Marie Plage',5
@@ -218,7 +218,7 @@
 21300,0,'Matin',213
 21401,0,'Collège N-D Anges',214
 21500,0,'Collège Irene Joliot-Curie',215
-21501,0,'Pas Échelle',215
+21501,0,'Vingrau Pas Échelle',215
 21601,0,'Après-Midi',216
 21600,0,'Matin',216
 21701,0,'Après-Midi',217
@@ -263,14 +263,14 @@
 2900201,0,'Corneilla-La-Rivière',29002
 2900200,0,'Gare Routière Méditerranée',29002
 2900301,0,'Canet Plage',29003
-2900300,0,'Catalogne J Violet',29003
+2900300,0,'Catalogne',29003
 2900400,0,'Canohès Caratg',29004
-2900401,0,'Catalogne J Violet',29004
+2900401,0,'Catalogne',29004
 2900500,0,'Gare TGV',29005
 2900501,0,'Ste-Marie Plage',29005
 2900601,0,'Baixas Templiers',29006
-2900600,0,'Catalogne J Violet',29006
-2900900,0,'Catalogne J Violet',29009
+2900600,0,'Catalogne',29006
+2900900,0,'Catalogne',29009
 2900901,0,'Espira-De-L''Agly',29009
 2901200,0,'Catalogne J Violet',29012
 2901201,0,'Torreilles Plage',29012
